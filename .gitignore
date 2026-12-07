@@ -1,0 +1,6 @@
+.DS_Store
+/tiny-tsdb
+/my-tiny-tsdb
+/tiny-tsdb-data/
+*.test
+*.out
